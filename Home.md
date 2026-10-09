@@ -7,31 +7,31 @@
 
 | | スクリプト | 内容 |
 |---|---|---|
-| <img src="images/noise-gradient.png" width="96"> | [ノイズグラデーション](ノイズグラデーション) | 2色をノイズや網点などの模様で混ぜるグラデーション |
-| <img src="images/path-gradient.png" width="96"> | [パスグラデーション](パスグラデーション) | ベジェ曲線に沿って色が変わるグラデーション |
-| <img src="images/step-gradient-icon.png" width="96"> | [段階グラデーション](段階グラデーション) | 色が段階的に切り替わるグラデーション |
+| <img src="https://raw.githubusercontent.com/wiki/teruyoshii/Teruyoshi_AviUtl2_Scripts/images/noise-gradient.png" width="96"> | [ノイズグラデーション](https://github.com/teruyoshii/Teruyoshi_AviUtl2_Scripts/wiki/ノイズグラデーション) | 2色をノイズや網点などの模様で混ぜるグラデーション |
+| <img src="https://raw.githubusercontent.com/wiki/teruyoshii/Teruyoshi_AviUtl2_Scripts/images/path-gradient.png" width="96"> | [パスグラデーション](https://github.com/teruyoshii/Teruyoshi_AviUtl2_Scripts/wiki/パスグラデーション) | ベジェ曲線に沿って色が変わるグラデーション |
+| <img src="https://raw.githubusercontent.com/wiki/teruyoshii/Teruyoshi_AviUtl2_Scripts/images/step-gradient-icon.png" width="96"> | [段階グラデーション](https://github.com/teruyoshii/Teruyoshi_AviUtl2_Scripts/wiki/段階グラデーション) | 色が段階的に切り替わるグラデーション |
 
 ### ぼかし・透明度
 
 | | スクリプト | 内容 |
 |---|---|---|
-| <img src="images/path-blur.webp" width="96"> | [パスブラー](パスブラー) | オブジェクトをベジェ曲線の形に沿って流す方向ブラー |
-| <img src="images/alpha-noise-icon.png" width="96"> | [透明度をノイズに適用](透明度をノイズに適用) | 半透明の部分を、不透明か透明かの点の集まりに置き換える |
+| <img src="https://raw.githubusercontent.com/wiki/teruyoshii/Teruyoshi_AviUtl2_Scripts/images/path-blur.webp" width="96"> | [パスブラー](https://github.com/teruyoshii/Teruyoshi_AviUtl2_Scripts/wiki/パスブラー) | オブジェクトをベジェ曲線の形に沿って流す方向ブラー |
+| <img src="https://raw.githubusercontent.com/wiki/teruyoshii/Teruyoshi_AviUtl2_Scripts/images/alpha-noise-icon.png" width="96"> | [透明度をノイズに適用](https://github.com/teruyoshii/Teruyoshi_AviUtl2_Scripts/wiki/透明度をノイズに適用) | 半透明の部分を、不透明か透明かの点の集まりに置き換える |
 
 ### 色の変換
 
 | | スクリプト | 内容 |
 |---|---|---|
-| <img src="images/color-extract-icon.png" width="96"> | [特定色抽出](特定色抽出) | 指定した色に近い部分だけを残し、他を透明にする |
-| <img src="images/color-replace-icon.png" width="96"> | [特定色変換](特定色変換) | 指定した色に近い部分だけを別の色に置き換える |
-| <img src="images/color-mapping-icon.png" width="96"> | [色マッピング](色マッピング) | 指定した2色の間の色を、別の2色の間の色に移す |
+| <img src="https://raw.githubusercontent.com/wiki/teruyoshii/Teruyoshi_AviUtl2_Scripts/images/color-extract-icon.png" width="96"> | [特定色抽出](https://github.com/teruyoshii/Teruyoshi_AviUtl2_Scripts/wiki/特定色抽出) | 指定した色に近い部分だけを残し、他を透明にする |
+| <img src="https://raw.githubusercontent.com/wiki/teruyoshii/Teruyoshi_AviUtl2_Scripts/images/color-replace-icon.png" width="96"> | [特定色変換](https://github.com/teruyoshii/Teruyoshi_AviUtl2_Scripts/wiki/特定色変換) | 指定した色に近い部分だけを別の色に置き換える |
+| <img src="https://raw.githubusercontent.com/wiki/teruyoshii/Teruyoshi_AviUtl2_Scripts/images/color-mapping-icon.png" width="96"> | [色マッピング](https://github.com/teruyoshii/Teruyoshi_AviUtl2_Scripts/wiki/色マッピング) | 指定した2色の間の色を、別の2色の間の色に移す |
 
 ### 配置・動き
 
 | | スクリプト | 内容 |
 |---|---|---|
-| <img src="images/corner-layout.gif" width="96"> | [四隅に配置](四隅に配置) | オブジェクトを画面の四隅に並べる |
-| <img src="images/audio-sync.gif" width="96"> | [音声同期](音声同期) | 音量に合わせてトラックバーの値を動かす(トラックバーの移動方法) |
+| <img src="https://raw.githubusercontent.com/wiki/teruyoshii/Teruyoshi_AviUtl2_Scripts/images/corner-layout.gif" width="96"> | [四隅に配置](https://github.com/teruyoshii/Teruyoshi_AviUtl2_Scripts/wiki/四隅に配置) | オブジェクトを画面の四隅に並べる |
+| <img src="https://raw.githubusercontent.com/wiki/teruyoshii/Teruyoshi_AviUtl2_Scripts/images/audio-sync.gif" width="96"> | [音声同期](https://github.com/teruyoshii/Teruyoshi_AviUtl2_Scripts/wiki/音声同期) | 音量に合わせてトラックバーの値を動かす(トラックバーの移動方法) |
 
 ## 導入方法
 
