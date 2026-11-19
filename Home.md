@@ -26,12 +26,20 @@
 | <img src="https://raw.githubusercontent.com/wiki/teruyoshii/Teruyoshi_AviUtl2_Scripts/images/color-replace-icon.png" width="96"> | [特定色変換](https://github.com/teruyoshii/Teruyoshi_AviUtl2_Scripts/wiki/特定色変換) | 指定した色に近い部分だけを別の色に置き換える |
 | <img src="https://raw.githubusercontent.com/wiki/teruyoshii/Teruyoshi_AviUtl2_Scripts/images/color-mapping-icon.png" width="96"> | [色マッピング](https://github.com/teruyoshii/Teruyoshi_AviUtl2_Scripts/wiki/色マッピング) | 指定した2色の間の色を、別の2色の間の色に移す |
 
+### 変形
+
+| | スクリプト | 内容 |
+|---|---|---|
+| <img src="https://raw.githubusercontent.com/wiki/teruyoshii/Teruyoshi_AviUtl2_Scripts/images/density-curve-icon.png" width="96"> | [密度カーブ](https://github.com/teruyoshii/Teruyoshi_AviUtl2_Scripts/wiki/密度カーブ) | 指定した方向に、場所ごとに違う割合で伸び縮みさせる |
+| <img src="https://raw.githubusercontent.com/wiki/teruyoshii/Teruyoshi_AviUtl2_Scripts/images/polar-icon.png" width="96"> | [極座標変換_Te](https://github.com/teruyoshii/Teruyoshi_AviUtl2_Scripts/wiki/極座標変換_Te) | 長方形を円の形に曲げる。範囲の指定や逆変換もできる |
+
 ### 配置・動き
 
 | | スクリプト | 内容 |
 |---|---|---|
-| <img src="https://raw.githubusercontent.com/wiki/teruyoshii/Teruyoshi_AviUtl2_Scripts/images/corner-layout.gif" width="96"> | [四隅に配置](https://github.com/teruyoshii/Teruyoshi_AviUtl2_Scripts/wiki/四隅に配置) | オブジェクトを画面の四隅に並べる |
-| <img src="https://raw.githubusercontent.com/wiki/teruyoshii/Teruyoshi_AviUtl2_Scripts/images/audio-sync.gif" width="96"> | [音声同期](https://github.com/teruyoshii/Teruyoshi_AviUtl2_Scripts/wiki/音声同期) | 音量に合わせてトラックバーの値を動かす(トラックバーの移動方法) |
+| <img src="https://raw.githubusercontent.com/wiki/teruyoshii/Teruyoshi_AviUtl2_Scripts/images/corner-layout.webp" width="96"> | [四隅に配置](https://github.com/teruyoshii/Teruyoshi_AviUtl2_Scripts/wiki/四隅に配置) | オブジェクトを画面の四隅に並べる |
+| <img src="https://raw.githubusercontent.com/wiki/teruyoshii/Teruyoshi_AviUtl2_Scripts/images/rect-loop.webp" width="96"> | [矩形ループ_Te](https://github.com/teruyoshii/Teruyoshi_AviUtl2_Scripts/wiki/矩形ループ_Te) | 矩形の外に出た部分を反対側からループさせる |
+| <img src="https://raw.githubusercontent.com/wiki/teruyoshii/Teruyoshi_AviUtl2_Scripts/images/audio-sync.webp" width="96"> | [音声同期](https://github.com/teruyoshii/Teruyoshi_AviUtl2_Scripts/wiki/音声同期) | 音量に合わせてトラックバーの値を動かす(トラックバーの移動方法) |
 
 ## 導入方法
 

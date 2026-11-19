@@ -17,7 +17,13 @@
 - [特定色変換](https://github.com/teruyoshii/Teruyoshi_AviUtl2_Scripts/wiki/特定色変換)
 - [色マッピング](https://github.com/teruyoshii/Teruyoshi_AviUtl2_Scripts/wiki/色マッピング)
 
+**変形**
+
+- [密度カーブ](https://github.com/teruyoshii/Teruyoshi_AviUtl2_Scripts/wiki/密度カーブ)
+- [極座標変換_Te](https://github.com/teruyoshii/Teruyoshi_AviUtl2_Scripts/wiki/極座標変換_Te)
+
 **配置・動き**
 
 - [四隅に配置](https://github.com/teruyoshii/Teruyoshi_AviUtl2_Scripts/wiki/四隅に配置)
+- [矩形ループ_Te](https://github.com/teruyoshii/Teruyoshi_AviUtl2_Scripts/wiki/矩形ループ_Te)
 - [音声同期](https://github.com/teruyoshii/Teruyoshi_AviUtl2_Scripts/wiki/音声同期)
